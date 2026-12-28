@@ -14,7 +14,7 @@ Delhi University undergraduates on the UGCF-2022 slabs who want to know where th
 
 ## How to open it
 
-Open `index.html` in any browser, on a phone or a computer. Nothing to install and nothing to compile. If GitHub Pages is on for this repo, the same file is served at the Pages link.
+Open `index.html` in any browser, on a phone or a computer. Nothing to install and nothing to compile. 
 
 ## What it stores, and where
 
@@ -38,4 +38,4 @@ The slabs are Delhi University's, from UGCF-2022: 67, 70, 75, 80 and 85 per cent
 
 ## How it is built
 
-One HTML file. React and the styles are inlined when the file is built, so what you open is the whole app: no dependencies, no network requests, no server. The data model is deliberately plain: subjects with attended and held counts, and a flat list of dated records. That is why the backup code is readable by a person, and why the app is easy to change.
+One HTML file. React and the styles are inlined, so what you open is the whole app: no dependencies, no network requests, no server. The data model is deliberately plain: subjects with attended and held counts, and a flat list of dated records. That is why the backup code is readable by a person, and why the app is easy to change.

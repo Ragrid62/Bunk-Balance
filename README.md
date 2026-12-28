@@ -1,41 +1,45 @@
 # Bunk Balance
 
-An attendance calculator for Delhi University. It answers the question a percentage does not: what mark am I heading for, and how many classes can I still miss.
+An attendance calculator for university classes. It works out how many classes you can still miss and still stay above your college's attendance requirement, and what your marks will be if you keep going the way you are.
 
-## What it is
-
-Bunk Balance tracks attendance subject by subject and turns it into the number that actually counts, the DU attendance mark. Lectures are scored out of 6 and tutorials out of 5, inside an internal assessment of 30. For every subject you see the percentage, the mark it earns today, and how many more classes you can miss and stay in that slab. Add the classes you have left in the semester and it also tells you where you would finish if you attended all of them.
-
-Classes are marked on a calendar. Tap a date, mark what happened, and the totals follow. Every mark is kept as a dated record you can read back, change or undo. Past dates default to note only, so logging a class you missed two months ago does not quietly rewrite numbers you have already given the college.
+Built for Delhi University's attendance slabs (67%, 70%, 75%, 80% and 85%), where lectures and tutorials are marked separately.
 
 ## Who it is for
 
-Delhi University undergraduates on the UGCF-2022 slabs who want to know where they stand before the shortfall notice arrives. It assumes the DU slabs. It needs no account and no login, and once the file is open it works with the connection off.
+Students who keep their attendance in their head and only find out they are short at the end of the semester. Add your subjects once, mark each class as it happens, and the numbers stay current.
 
 ## How to open it
 
-Open `index.html` in any browser, on a phone or a computer. Nothing to install and nothing to compile. 
+1. Download `index.html`.
+2. Double-click it. It opens in your browser.
 
-## What it stores, and where
+There is nothing to install, no account, and no internet connection needed. It is a single file, so you can also keep it in a folder or mail it to yourself.
 
-Everything you enter stays in your browser's local storage on that device. Nothing is sent anywhere: no server, no account, no analytics. That has a few consequences worth knowing:
+On a phone, open the file in your browser and use **Add to Home Screen** so it opens like an app.
 
-- Your data is per browser. Another browser, or another phone, starts empty.
-- Clearing site data, or browsing in private mode, can wipe it. Keep a backup code.
-- Replacing the app file with a newer version does not touch your data, because your data lives in the browser and not in the file.
+## What it does
 
-## Backup and restore
+- **Main** shows every subject at a glance: attendance percentage, marks so far, and how many classes you can still miss. One tap opens today's classes.
+- **Calendar** is where you mark classes. Tap a date, choose the subject and whether the class was attended or missed. Past dates can be counted in the totals or kept as a note only.
+- **Results** has the maths behind each subject: what you have, what you need, and what is still reachable.
+- **Records** lists every mark you have saved, newest first, with an undo.
+- **Subjects** is where you add, edit or remove a subject and its current totals.
+- The **☰ menu** holds the once-a-semester jobs: your timetable, backups, and removing a subject, plus two short guides that walk through setup and a day of marking.
 
-Open the ☰ menu, go to Backup & restore, and tap Save everything. You get a readable code: plain text listing your subjects, their attended and held totals, every dated record and your weekly timetable. Paste it into your notes or anywhere you keep things. To bring it back, paste the code into the same screen. The app checks it, shows what it is about to replace, and waits for you to confirm. One code moves a whole semester to a new phone.
+## Where your data lives
 
-## The two guides
+Everything you type stays in your own browser, in its local storage. Nothing is uploaded and there is no server behind it. That also means:
 
-The ☰ menu holds two short guides. Setting up is the once-a-semester job: add a subject with its current totals, mark which weekdays each class happens, and make a backup. Day to day is a practice run on a sample subject: read a mark, mark a class, undo a wrong tap, leave a note. Each step outlines the control it is talking about and dims everything else, so there is one thing to look at. Either guide can be skipped at any point.
+- Clearing your browser data, or switching browser or device, starts you from empty.
+- The file and the data are separate. Sending someone the HTML file does not send your subjects with it.
 
-## One caveat
+## Backups
 
-The slabs are Delhi University's, from UGCF-2022: 67, 70, 75, 80 and 85 per cent. Below 67 the app says so and leaves the call to your college. If you are not at DU, or your college sets its own attendance rules, read the marks as a guide and check your notice.
+Open **☰ menu → Backup & restore** and press **Save everything**. You get a plain text backup: your subjects, totals, every record and note, and your timetable. Copy it into a note, a file, or a message to yourself.
 
-## How it is built
+To restore, paste that text into the same panel and press **Check backup**. It shows what the backup holds before anything changes, and asks before replacing your current data.
 
-One HTML file. React and the styles are inlined, so what you open is the whole app: no dependencies, no network requests, no server. The data model is deliberately plain: subjects with attended and held counts, and a flat list of dated records. That is why the backup code is readable by a person, and why the app is easy to change.
+## Limits
+
+- Attendance rules differ by college and course. The slabs in Results follow Delhi University's amended Ordinance VIII-F (March 2023). Check your own course's rules before relying on them.
+- It is a calculator, not an official record. Your college's own register decides.
